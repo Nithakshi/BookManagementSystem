@@ -1,0 +1,15 @@
+.topbar{
+  background: linear-gradient(180deg,#3b73c5,#2e5fa7);
+  color:#fff; padding:18px 20px; text-align:center;
+  font-size:26px; font-weight:800;
+}
+.nav{
+  background:#f3f6fb; border-bottom:1px solid #d7e0ef;
+  display:flex; justify-content:center; gap:18px; padding:12px;
+}
+.nav a{
+  text-decoration:none; color:#2d4a7a; font-weight:700;
+  padding:8px 14px; border-radius:8px;
+}
+.nav a.active{ background:#2f66b3; color:#fff; }
+.page{ max-width:1100px; margin:22px auto; padding:0 16px; }

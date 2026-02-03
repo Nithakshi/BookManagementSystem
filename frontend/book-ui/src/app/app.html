@@ -1,0 +1,22 @@
+<div class="page">
+  <div class="topbar">
+    <div class="topbar-inner">
+      <div class="brand">
+        <img class="brand-logo" src="assets/easy-lib-logo.png" alt="logo" />
+        <div>
+          <div class="brand-title">Book Management System</div>
+          <div class="brand-sub">Books, Made Simple</div>
+        </div>
+      </div>
+
+      <div class="tabs">
+        <a routerLink="/" routerLinkActive="active" [routerLinkActiveOptions]="{ exact: true }">Dashboard</a>
+        <a routerLink="/add-book" routerLinkActive="active">Add Book</a>
+      </div>
+    </div>
+  </div>
+
+  <div class="container">
+    <router-outlet></router-outlet>
+  </div>
+</div>
